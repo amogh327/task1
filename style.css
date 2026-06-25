@@ -1,0 +1,32 @@
+body{
+    font-family: Arial;
+    margin:0;
+}
+
+nav{
+    background:#333;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+section{
+    padding:50px;
+    text-align:center;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+@media(max-width:768px){
+    nav a{
+        display:block;
+        margin:10px;
+    }
+}
